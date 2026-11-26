@@ -1,8 +1,8 @@
 # Snooze Button Roast
 
 [![make.fun](https://make.fun/badge/u-carbon-forge-snooze-button-roast-14cbafc6.svg)](https://make.fun/bounty/u-carbon-forge-snooze-button-roast-14cbafc6)
-[![Rank](https://make.fun/badge/huydieu9296/snooze-button-roast/rank.svg)](https://make.fun/bounty/u-carbon-forge-snooze-button-roast-14cbafc6)
-[![Reward](https://make.fun/badge/huydieu9296/snooze-button-roast/reward.svg)](https://make.fun/bounty/u-carbon-forge-snooze-button-roast-14cbafc6)
+[![Rank](https://make.fun/badge/u-carbon-forge-snooze-button-roast-14cbafc6/huydieu9296/snooze-button-roast/rank.svg)](https://make.fun/bounty/u-carbon-forge-snooze-button-roast-14cbafc6)
+[![Reward](https://make.fun/badge/u-carbon-forge-snooze-button-roast-14cbafc6/huydieu9296/snooze-button-roast/reward.svg)](https://make.fun/bounty/u-carbon-forge-snooze-button-roast-14cbafc6)
 
 One line, best laugh: a roast of the snooze button — my entry for the [make.fun bounty](https://make.fun/bounty/u-carbon-forge-snooze-button-roast-14cbafc6).
 
